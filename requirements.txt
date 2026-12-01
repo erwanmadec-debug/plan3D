@@ -1,0 +1,7 @@
+pymupdf
+reportlab
+numpy
+shapely
+trimesh
+mapbox-earcut
+matplotlib

@@ -1,0 +1,60 @@
+{
+  "echelle_m_par_pt": 0.025,
+  "pt_par_m": 40.0,
+  "coherence_cotes": {
+    "ecart_max_relatif": 0.0,
+    "ok": true
+  },
+  "cotes_lues": [
+    {
+      "texte": "12.40 m",
+      "valeur_m": 12.4,
+      "longueur_pdf_pt": 496.0
+    },
+    {
+      "texte": "7.30 m",
+      "valeur_m": 7.3,
+      "longueur_pdf_pt": 292.0
+    },
+    {
+      "texte": "5.00 m",
+      "valeur_m": 5.0,
+      "longueur_pdf_pt": 200.0
+    },
+    {
+      "texte": "12.40 m",
+      "valeur_m": 12.4,
+      "longueur_pdf_pt": 496.0
+    },
+    {
+      "texte": "3.00 m",
+      "valeur_m": 3.0,
+      "longueur_pdf_pt": 120.0
+    }
+  ],
+  "contour_plan_m": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      12.4,
+      0.0
+    ],
+    [
+      12.4,
+      7.3
+    ],
+    [
+      0.0,
+      7.3
+    ]
+  ],
+  "cloisons_m": [
+    {
+      "x_m": 5.0,
+      "longueur_m": 7.2
+    }
+  ],
+  "hauteur_m": 3.0
+}
