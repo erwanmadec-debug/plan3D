@@ -1,0 +1,14 @@
+{
+  "longueur_m": 12.4,
+  "largeur_m": 7.3,
+  "hauteur_m": 3.0,
+  "perimetre_m": 39.4,
+  "surface_sol_m2": 90.52,
+  "volume_m3": 271.56,
+  "cloisons": [
+    {
+      "x_m": 5.0,
+      "longueur_m": 7.2
+    }
+  ]
+}
